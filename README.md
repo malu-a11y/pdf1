@@ -2,6 +2,8 @@
 
 Android Chrome向けの、端末内PDFをオフラインで読むPWAです。PDFの読み込みと表示は端末内で行い、ファイルを外部へ送信しません。
 
+公開版: [PaperViewを開く](https://malu-a11y.github.io/pdf1/)
+
 ## 開発
 
 ```sh
